@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>formularios-1</title>
+  </head>
+  <body>
+    <!-- siempre va encapsulado dentro de la etiqueta form -->
+    <!-- todos los datos que esté dentro de esa etiqueta form, se envian juntos -->
+
+    <form action="pagina2.html" method="GET">
+      <label for="nombre">introduce tu nombre:</label>
+      <input type="text" name="nombre" id="nombre" placeholder="José luís" />
+
+      <br /><br />
+
+      <label for="fecha">fecha de nacimiento:</label>
+      <input type="date" name="fecha" id="fecha" />
+
+      <br /><br />
+
+      <label for="num_hijos">número de hijos:</label>
+      <input
+        type="number"
+        name="num_hijos"
+        id="num_hijos"
+        min="0"
+        max="30"
+        placeholder="3"
+      />
+      <br /><br />
+      <label for="email">*tu e-mail:</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="mieamil@email.com"
+        required
+      />
+      <br /><br />
+
+      <!-- campo de comentarios -->
+      <label for="comentarios">Comentarios:</label>
+      <textarea
+        name="comentarios"
+        id="comentarios"
+        placeholder="es posible realizar envío urgente?"
+        cols="30"
+        rows="5"
+        maxlength="70"
+      ></textarea>
+
+      <!-- opcion 1 para submit (enviar conjunto de datos) 
+        <input type="submit" value="ENVIAR!">-->
+      <br /><br />
+      <!-- opcion 2 para submit es usar un botón (ventaja: innerHTML  ) -->
+      <button type="submit">ENVIAR!</button>
+      <!-- reset para borrarlo todo. CUIDADO! -->
+      <input type="reset" value="Borrar todo" />
+      <br /><br />
+      <small>* datos requeridos</small>
+
+      <!-- 
+        opcion rapida (menos accesibilidad)
+        <label>introduce tu nombre:
+            <input type="text" name="nombre" id="nombre">
+        </label> -->
+    </form>
+  </body>
+</html>
